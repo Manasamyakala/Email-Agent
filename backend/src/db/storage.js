@@ -7,8 +7,6 @@ import config from '../config/index.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const DATA_DIR = path.resolve(__dirname, '../../data');
-
-// MongoDB Schema Definitions
 const jobSchema = new mongoose.Schema({
   jobId: { type: String, required: true, unique: true },
   title: { type: String, required: true },
